@@ -62,3 +62,6 @@ Created an interactive dashboard featuring:
 **Project Type:** Data Analytics  
 **Tool:** Microsoft Excel  
 **Status:** Completed
+## Dashboard Preview
+
+![Retail Sales Dashboard](dashboard.png)
