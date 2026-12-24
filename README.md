@@ -64,4 +64,4 @@ Created an interactive dashboard featuring:
 **Status:** Completed
 ## Dashboard Preview
 
-![Retail Sales Dashboard](dashboard.png)
+![Retail Sales Dashboard](dashboard.png.png)
