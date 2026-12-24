@@ -38,7 +38,7 @@ Performed analysis using Pivot Tables:
 ### 3. Dashboard Development
 Created an interactive dashboard featuring:
 - KPI Cards
-- Five Pivot Charts
+- Pivot Charts
 - Interactive Slicers
 - Key Business Insights
 
